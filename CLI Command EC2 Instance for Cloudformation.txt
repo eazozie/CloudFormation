@@ -1,0 +1,11 @@
+aws cloudformation create-stack ^
+  --stack-name MyStack-CLI ^
+  --template-body file://ec2-instance-yaml-template.yaml ^
+  --capabilities CAPABILITY_NAMED_IAM
+  --region us-west-1
+
+
+aws cloudformation create-stack ^
+  --stack-name MyStack ^
+  --template-body file://ec2-stack.yml ^
+  --capabilities CAPABILITY_NAMED_IAM

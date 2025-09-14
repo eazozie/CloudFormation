@@ -1,0 +1,11 @@
+Resources:
+     myInstance:
+      Type: 'AWS::EC2::Instance'
+      Properties: 
+        ImageId: ami-0945610b37068d87a
+        InstanceType: t2.micro
+        AvailabilityZone: us-west-1c
+        Tags:
+          - Key: "Name"
+            Value: "Ebube Azozie"
+      
